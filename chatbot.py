@@ -1,16 +1,21 @@
 
 import os
 import time
+import streamlit as st
 from dotenv import load_dotenv
 from google import genai
 
+# Load local environment variables
 load_dotenv()
 
-API_KEY = os.getenv("GEMINI_API_KEY")
+# Get API key from local .env or Streamlit Cloud Secrets
+API_KEY = st.secrets.get("GEMINI_API_KEY") if hasattr(st, "secrets") else None
+API_KEY = API_KEY or os.getenv("GEMINI_API_KEY")
 
 if not API_KEY:
-    raise ValueError("Gemini API key not found in .env file")
+    raise ValueError("Gemini API key not found. Check Streamlit Secrets or .env file.")
 
+# Connect to Gemini
 client = genai.Client(api_key=API_KEY)
 
 SYSTEM_INSTRUCTION = """
