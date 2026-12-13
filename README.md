@@ -1,5 +1,11 @@
 # UniHelp – University FAQ Chatbot
 
+## Live Demo
+
+Try UniHelp – University FAQ Chatbot:
+
+🚀 **[Launch UniHelp Chatbot](https://uniapp-university-faq-chatbot-ywdokediqp4zf4aarntt7r.streamlit.app/)**
+
 ## Project Overview
 UniHelp is an AI-based FAQ Chatbot developed using Python and Natural Language Processing (NLP). It helps students find answers to common university-related questions.
 
