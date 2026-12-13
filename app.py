@@ -1,128 +1,84 @@
-
+import json
+import re
+import nltk
 import streamlit as st
-from chatbot import get_answer
+from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.metrics.pairwise import cosine_similarity
 
-st.set_page_config(
-    page_title="AI University Assistant",
-    page_icon="🎓",
-    layout="centered"
-)
-
-# Custom design
-st.markdown("""
-<style>
-.stApp {
-    background-color: #f5f8ff;
+# NLTK preprocessing: tokenize, clean, and remove common stop words.
+STOP_WORDS = {
+    "a", "an", "the", "is", "are", "am", "was", "were", "do", "does",
+    "did", "how", "what", "when", "where", "who", "why", "can", "could",
+    "would", "should", "i", "we", "you", "my", "our", "your", "to",
+    "for", "of", "in", "on", "at", "and", "or", "me", "it", "this",
+    "that", " there", "be", "have", "has", "had"
 }
 
-.main-title {
-    text-align: center;
-    color: #173b70;
-    font-size: 34px;
-    font-weight: 800;
-}
+def preprocess_text(text):
+    text = text.lower()
+    tokens = nltk.wordpunct_tokenize(text)
+    cleaned_tokens = [
+        token for token in tokens
+        if re.search(r"[a-z0-9]", token) and token not in STOP_WORDS
+    ]
+    return " ".join(cleaned_tokens)
 
-.subtitle {
-    text-align: center;
-    color: #64748b;
-    margin-bottom: 30px;
-}
+# Load the FAQ dataset.
+with open("faqs.json", "r", encoding="utf-8") as file:
+    faqs = json.load(file)
 
-div[data-testid="stChatMessage"] {
-    background: white;
-    border: 1px solid #e2e8f0;
-    border-radius: 15px;
-    padding: 14px;
-    margin-bottom: 12px;
-}
+questions = [item["question"] for item in faqs]
+answers = [item["answer"] for item in faqs]
 
-</style>
-""", unsafe_allow_html=True)
+# Convert FAQ questions into TF-IDF vectors.
+processed_questions = [preprocess_text(q) for q in questions]
+vectorizer = TfidfVectorizer(ngram_range=(1, 2))
+faq_vectors = vectorizer.fit_transform(processed_questions)
 
-# Header
-st.markdown(
-    '<div class="main-title">🎓 AI University Assistant</div>',
-    unsafe_allow_html=True
-)
+def get_answer(user_question):
+    cleaned_question = preprocess_text(user_question)
+    user_vector = vectorizer.transform([cleaned_question])
 
-st.markdown(
-    '<div class="subtitle">Your smart companion for university learning</div>',
-    unsafe_allow_html=True
-)
+    scores = cosine_similarity(user_vector, faq_vectors)[0]
+    best_index = scores.argmax()
+    best_score = scores[best_index]
 
-# Sidebar
-with st.sidebar:
+    # Avoid returning an unrelated answer when similarity is very low.
+    if best_score < 0.15 or not cleaned_question.strip():
+        return "Sorry, I could not find a suitable answer. Please try asking in a different way.", best_score
 
-    st.title("🎓 Uni Assistant")
+    return answers[best_index], best_score
 
-    st.write("Your personal AI study companion.")
+# Streamlit user interface.
+st.set_page_config(page_title="UniHelp Chatbot", page_icon="🎓")
+st.title("🎓 UniHelp - University FAQ Chatbot")
+st.write("Ask questions about admissions, fees, programs, exams, results, and campus facilities.")
 
-    if st.button("➕ New Chat", use_container_width=True):
-        st.session_state.messages = []
-        st.rerun()
-
-    st.divider()
-
-    st.caption("Powered by Google Gemini AI")
-    st.caption("Version 1.0")
-
-# Chat history
 if "messages" not in st.session_state:
-    st.session_state.messages = []
+    st.session_state.messages = [
+        {"role": "assistant", "content": "Hello! Welcome to UniHelp. How can I help you today?"}
+    ]
 
-# Welcome
-if not st.session_state.messages:
-    st.info(
-        "👋 Hello! Ask me anything about university, "
-        "programming, studies or general knowledge."
-    )
-
-# Display previous messages
 for message in st.session_state.messages:
-
     with st.chat_message(message["role"]):
         st.write(message["content"])
 
-# Input
-user_question = st.chat_input("💬 Ask your question here...")
+user_question = st.chat_input("Type your university question here...")
 
 if user_question:
-
-    st.session_state.messages.append({
-        "role": "user",
-        "content": user_question
-    })
-
-    with st.chat_message("user"):
-        st.write(user_question)
-
-    # Recent conversation only
-    history = st.session_state.messages[-6:]
-
-    conversation = "\n".join(
-        f'{m["role"]}: {m["content"]}'
-        for m in history
+    st.session_state.messages.append(
+        {"role": "user", "content": user_question}
     )
 
-    try:
+    answer, score = get_answer(user_question)
+    st.session_state.messages.append(
+        {"role": "assistant", "content": answer}
+    )
 
-        with st.chat_message("assistant"):
+    st.rerun()
 
-            with st.spinner("Thinking..."):
-
-                answer, response_time = get_answer(conversation)
-
-                st.write(answer)
-
-                st.caption(
-                    f"⚡ Response generated in {response_time} seconds"
-                )
-
-        st.session_state.messages.append({
-            "role": "assistant",
-            "content": answer
-        })
-
-    except Exception as e:
-
-        st.error(f"Something went wrong: {e}")
+if st.button("Clear Chat"):
+    st.session_state.messages = [
+        {"role": "assistant", "content": "Hello! Welcome to UniHelp. How can I help you today?"}
+    ]
+    st.rerun()

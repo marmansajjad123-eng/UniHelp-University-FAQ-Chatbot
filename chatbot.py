@@ -5,26 +5,40 @@ import streamlit as st
 from dotenv import load_dotenv
 from google import genai
 
-# Load local environment variables
+# Load API key
 load_dotenv()
 
-# Get API key from local .env or Streamlit Cloud Secrets
-API_KEY = st.secrets.get("GEMINI_API_KEY") if hasattr(st, "secrets") else None
-API_KEY = API_KEY or os.getenv("GEMINI_API_KEY")
+try:
+    API_KEY = st.secrets["GEMINI_API_KEY"]
+except Exception:
+    API_KEY = os.getenv("GEMINI_API_KEY")
 
 if not API_KEY:
-    raise ValueError("Gemini API key not found. Check Streamlit Secrets or .env file.")
+    raise ValueError("Gemini API key not found.")
 
 # Connect to Gemini
 client = genai.Client(api_key=API_KEY)
 
 SYSTEM_INSTRUCTION = """
-You are a helpful University Student AI Assistant.
-Answer university and general questions.
-Use simple English.
-Keep answers clear and concise.
-Give examples when useful.
-If unsure, say so honestly.
+You are an intelligent AI University Assistant.
+
+Answer questions about:
+- University and education
+- Programming and coding
+- Artificial Intelligence
+- Python and C++
+- Computer Science
+- Mathematics
+- General Knowledge
+- Technology
+
+Instructions:
+- Answer the user's actual question.
+- Use simple English.
+- Give clear explanations.
+- Provide examples when useful.
+- Never give unrelated answers.
+- If you are unsure, say so honestly.
 """
 
 def get_answer(user_question):
@@ -36,13 +50,13 @@ def get_answer(user_question):
         contents=user_question,
         config={
             "system_instruction": SYSTEM_INSTRUCTION,
-            "max_output_tokens": 500,
+            "max_output_tokens": 800,
             "temperature": 0.5
         }
     )
 
+    answer = response.text
+
     response_time = round(time.time() - start_time, 2)
 
-    print(f"Gemini Response Time: {response_time} seconds")
-
-    return response.text, response_time
+    return answer, response_time

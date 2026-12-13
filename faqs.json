@@ -1,34 +1,402 @@
 [
     {
         "question": "How can I apply for university admission?",
-        "answer": "You can apply for university admission through the official university admission portal."
+        "answer": "You can apply through the university's official admission portal. Complete the online form and follow the instructions provided there."
     },
     {
-        "question": "How can I check my fee?",
-        "answer": "You can check your fee details through the university student portal."
+        "question": "When does the admission process start?",
+        "answer": "Admission dates vary by semester and academic year. Check the university's official admission announcements for the current schedule."
+    },
+    {
+        "question": "What documents are required for admission?",
+        "answer": "Commonly required documents include previous academic transcripts, certificates, identification documents, photographs, and the completed application form. Check the official checklist."
+    },
+    {
+        "question": "What is the minimum eligibility for admission?",
+        "answer": "Eligibility depends on the degree program. Review the program's official admission criteria before applying."
+    },
+    {
+        "question": "Can I apply to more than one degree program?",
+        "answer": "Many universities allow applicants to select multiple programs, but the available choices depend on the admission policy. Check the application portal."
+    },
+    {
+        "question": "How can I check my application status?",
+        "answer": "Log in to the admission portal using your application credentials and open the application status section."
+    },
+    {
+        "question": "Is there an application processing fee?",
+        "answer": "An application fee may apply. The current amount and payment method should be confirmed from the official admission notice."
+    },
+    {
+        "question": "Can I edit my admission form after submission?",
+        "answer": "Some portals allow corrections before the deadline, while others require contacting the admission office. Check the portal instructions."
+    },
+    {
+        "question": "What should I do if I forget my admission portal password?",
+        "answer": "Use the Forgot Password option on the portal. If you cannot reset it, contact the university's admission or IT support office."
+    },
+    {
+        "question": "How will I know if I am selected for admission?",
+        "answer": "Selection information is usually published on the admission portal or merit list. Follow the official instructions for confirmation."
+    },
+    {
+        "question": "How can I find the university fee structure?",
+        "answer": "Check the fee or admissions section of the university's official website for the latest program-wise fee details."
+    },
+    {
+        "question": "Can I pay my fee in installments?",
+        "answer": "Installment options depend on university policy. Contact the accounts office to ask about available plans."
+    },
+    {
+        "question": "What payment methods are accepted?",
+        "answer": "Accepted methods may include bank deposit, online transfer, or designated payment channels. Follow the payment instructions on your official fee challan."
+    },
+    {
+        "question": "Where can I download my fee challan?",
+        "answer": "If the university provides an online portal, sign in and look for the fee or challan section. Otherwise contact the accounts office."
+    },
+    {
+        "question": "What should I do if my fee payment is not updated?",
+        "answer": "Keep your payment receipt and contact the accounts office with your student or application ID and payment details."
+    },
+    {
+        "question": "Are scholarships available for students?",
+        "answer": "Scholarships may be offered based on merit, financial need, or other criteria. Check the university's official scholarship announcements."
     },
     {
         "question": "How can I apply for a scholarship?",
-        "answer": "You can apply for scholarships by checking the eligibility criteria and submitting the required application."
+        "answer": "Read the scholarship eligibility criteria and submit the required application and supporting documents before the stated deadline."
     },
     {
-        "question": "What is the attendance requirement?",
-        "answer": "Students should maintain the minimum attendance percentage required by their university."
+        "question": "Can I get a fee concession?",
+        "answer": "Fee concessions depend on university policy and eligibility. Ask the student affairs or accounts office about the application process."
     },
     {
-        "question": "How can I check my exam schedule?",
-        "answer": "You can check your exam schedule through the official university website or student portal."
+        "question": "Is the admission fee refundable?",
+        "answer": "Refund rules vary by university and program. Review the official fee refund policy before making a payment."
     },
     {
-        "question": "How can I contact my teacher?",
-        "answer": "You can contact your teacher through the official university communication channels."
+        "question": "Who should I contact about a fee issue?",
+        "answer": "Contact the university accounts or finance office and provide your receipt and student or application details."
     },
     {
-        "question": "How can I get my transcript?",
-        "answer": "You can request your academic transcript from the university examination or registrar office."
+        "question": "Which degree programs are offered?",
+        "answer": "Available programs vary by institution and campus. Check the official academic programs page for the current list."
+    },
+    {
+        "question": "Does the university offer computer science?",
+        "answer": "Check the official programs list to confirm whether Computer Science is offered at your campus and current intake."
+    },
+    {
+        "question": "Does the university offer business programs?",
+        "answer": "Consult the official department or programs page for available business and management degrees."
+    },
+    {
+        "question": "How long does a bachelor's degree take?",
+        "answer": "The duration depends on the degree and university regulations. Check the relevant program's official study plan."
+    },
+    {
+        "question": "Can I change my degree program?",
+        "answer": "Program transfers may be possible under specific rules. Contact your department or academic office to check eligibility."
+    },
+    {
+        "question": "Where can I find the course outline?",
+        "answer": "Course outlines are usually available from the department, learning management system, or academic office."
+    },
+    {
+        "question": "What is a credit hour?",
+        "answer": "A credit hour is a unit used to measure the academic workload of a course, according to the university's academic rules."
+    },
+    {
+        "question": "Can I take elective courses?",
+        "answer": "Elective availability depends on your program and semester plan. Ask your academic advisor or department."
+    },
+    {
+        "question": "Who can explain the program requirements?",
+        "answer": "Your department office or assigned academic advisor can explain the program structure and graduation requirements."
+    },
+    {
+        "question": "Are evening or weekend programs available?",
+        "answer": "Availability varies by university and program. Check the official program schedule or contact admissions."
+    },
+    {
+        "question": "How do I register for a semester?",
+        "answer": "Follow the semester registration instructions provided by your department or student portal before the deadline."
+    },
+    {
+        "question": "Where can I find my student ID?",
+        "answer": "Your student ID is usually provided after enrollment and may also appear on your student portal or university card."
+    },
+    {
+        "question": "How can I register for courses?",
+        "answer": "Log in to the student portal, open course registration, and select courses according to your approved study plan."
+    },
+    {
+        "question": "What should I do if a course is full?",
+        "answer": "Contact your department or academic advisor to ask whether a seat can be opened or an alternative section is available."
+    },
+    {
+        "question": "Can I drop a registered course?",
+        "answer": "Course withdrawal is governed by university deadlines and rules. Consult your department before making changes."
+    },
+    {
+        "question": "How can I update my contact information?",
+        "answer": "Use the student portal if profile editing is available, or contact the student records office."
+    },
+    {
+        "question": "What is semester freeze?",
+        "answer": "A semester freeze is an approved temporary break from studies, subject to university rules and required authorization."
+    },
+    {
+        "question": "How can I apply for a semester freeze?",
+        "answer": "Contact the academic office to obtain the applicable form, eligibility conditions, and submission deadline."
+    },
+    {
+        "question": "What happens if I miss the registration deadline?",
+        "answer": "Late registration rules vary. Contact your department or registrar immediately to ask about possible options."
+    },
+    {
+        "question": "How can I get an enrollment certificate?",
+        "answer": "Request an enrollment or bonafide certificate from the registrar or student records office."
     },
     {
         "question": "When do classes start?",
-        "answer": "Class starting dates are announced in the official university academic calendar."
+        "answer": "Class start dates are announced in the academic calendar or by the department."
+    },
+    {
+        "question": "Where can I find my class timetable?",
+        "answer": "Check the student portal, department notice board, or official learning management system."
+    },
+    {
+        "question": "How can I find my classroom?",
+        "answer": "Your timetable may show the room number. You can also ask the department office or campus help desk."
+    },
+    {
+        "question": "What should I do if a class is cancelled?",
+        "answer": "Check official university announcements and contact your instructor or department for updated information."
+    },
+    {
+        "question": "Is class attendance compulsory?",
+        "answer": "Attendance requirements are set by university and course policies. Check your course outline or student handbook."
+    },
+    {
+        "question": "How can I contact my course instructor?",
+        "answer": "Use the official university email, learning platform, or contact method shared by your instructor."
+    },
+    {
+        "question": "What is the learning management system?",
+        "answer": "A learning management system is an online platform used to share course materials, assignments, announcements, and grades."
+    },
+    {
+        "question": "How do I access online lectures?",
+        "answer": "Sign in to the university's learning platform and open the relevant course page for available lecture links or recordings."
+    },
+    {
+        "question": "Can I get lecture notes online?",
+        "answer": "If instructors upload notes, they are usually available through the course learning platform or official class group."
+    },
+    {
+        "question": "Who should I contact about a timetable clash?",
+        "answer": "Contact your department coordinator or academic office to discuss timetable conflicts."
+    },
+    {
+        "question": "When is the examination schedule announced?",
+        "answer": "The examination office or department publishes the schedule according to the academic calendar."
+    },
+    {
+        "question": "Where can I find my date sheet?",
+        "answer": "Check the student portal, examination office announcements, or official university notice board."
+    },
+    {
+        "question": "How can I get my exam admit card?",
+        "answer": "Follow the examination office instructions. Admit cards may be available through the student portal."
+    },
+    {
+        "question": "What should I bring to an examination?",
+        "answer": "Bring the required admit card or student ID and permitted stationery. Follow the instructions for your specific exam."
+    },
+    {
+        "question": "What happens if I miss an exam?",
+        "answer": "Contact the examination office immediately. Any make-up or special exam option depends on university rules."
+    },
+    {
+        "question": "How can I apply for a rechecking of my paper?",
+        "answer": "Ask the examination office for the official rechecking procedure, fee, and application deadline."
+    },
+    {
+        "question": "What is a supplementary examination?",
+        "answer": "A supplementary examination is an additional exam opportunity provided under the university's academic regulations."
+    },
+    {
+        "question": "Can I request a change in my exam centre?",
+        "answer": "Exam centre changes depend on university policy. Submit a request to the examination office if permitted."
+    },
+    {
+        "question": "What is the passing criteria?",
+        "answer": "Passing requirements can differ by program and course. Check your course outline and examination regulations."
+    },
+    {
+        "question": "Who should I contact about an exam issue?",
+        "answer": "Contact the examination office and provide your student ID, course details, and relevant documents."
+    },
+    {
+        "question": "When will semester results be announced?",
+        "answer": "Result dates are announced by the examination office. Check official university updates for the latest information."
+    },
+    {
+        "question": "How can I check my result?",
+        "answer": "Log in to the student portal and open the results or academic record section."
+    },
+    {
+        "question": "What should I do if my result is missing?",
+        "answer": "Contact the examination office with your student ID, course code, and semester details."
+    },
+    {
+        "question": "How can I get an official transcript?",
+        "answer": "Apply through the registrar or examination office using the university's transcript request procedure."
+    },
+    {
+        "question": "What is a GPA?",
+        "answer": "GPA means Grade Point Average. It represents academic performance using the university's grading scale."
+    },
+    {
+        "question": "What is a CGPA?",
+        "answer": "CGPA means Cumulative Grade Point Average. It summarizes grade points across completed semesters."
+    },
+    {
+        "question": "Can I improve a course grade?",
+        "answer": "Grade improvement options depend on university regulations. Ask the examination office about eligibility and deadlines."
+    },
+    {
+        "question": "How do I report an error in my result?",
+        "answer": "Submit a written query to the examination office with your student ID and supporting evidence."
+    },
+    {
+        "question": "Where can I find the grading policy?",
+        "answer": "The grading policy is usually included in the student handbook or academic regulations."
+    },
+    {
+        "question": "Can I download my result card?",
+        "answer": "If the student portal supports it, open your results section and use the download or print option."
+    },
+    {
+        "question": "Where is the university library?",
+        "answer": "Check the campus map or ask the reception desk for the library location."
+    },
+    {
+        "question": "What are the library opening hours?",
+        "answer": "Library hours may change during exams, holidays, and semester breaks. Check the library's official notice."
+    },
+    {
+        "question": "How can I get a library membership?",
+        "answer": "Ask the library desk about registration requirements and bring your student identification."
+    },
+    {
+        "question": "How many books can I borrow?",
+        "answer": "Borrowing limits depend on library rules and membership category. Confirm the current limit at the library desk."
+    },
+    {
+        "question": "How long can I keep a borrowed book?",
+        "answer": "The loan period is set by library policy and may differ by book type or membership category."
+    },
+    {
+        "question": "How can I renew a borrowed book?",
+        "answer": "Use the library portal if available or ask library staff before the due date."
+    },
+    {
+        "question": "What happens if I return a book late?",
+        "answer": "Late return penalties, if any, are determined by the library's current borrowing policy."
+    },
+    {
+        "question": "Can I access digital books?",
+        "answer": "The library may provide e-books and digital databases through its website or campus network."
+    },
+    {
+        "question": "How can I find a book in the library?",
+        "answer": "Search the library catalogue by title, author, or subject, then use the location details to find the item."
+    },
+    {
+        "question": "Can I study in the library?",
+        "answer": "Study spaces may be available subject to library rules, seating capacity, and opening hours."
+    },
+    {
+        "question": "Is Wi-Fi available on campus?",
+        "answer": "Campus Wi-Fi availability and login instructions are provided by the university's IT department."
+    },
+    {
+        "question": "How can I connect to campus Wi-Fi?",
+        "answer": "Use the login details and connection instructions supplied by the IT help desk or student portal."
+    },
+    {
+        "question": "Is there a cafeteria on campus?",
+        "answer": "Check the campus facilities page or ask reception for the location and operating hours of food services."
+    },
+    {
+        "question": "Is parking available for students?",
+        "answer": "Parking availability and permit rules vary by campus. Contact campus administration for current details."
+    },
+    {
+        "question": "Where can I find the campus map?",
+        "answer": "Look on the university website or ask the reception or student affairs office for a campus map."
+    },
+    {
+        "question": "Is there a medical centre on campus?",
+        "answer": "Ask campus administration or student affairs for information about on-campus health services and operating hours."
+    },
+    {
+        "question": "Are sports facilities available?",
+        "answer": "Sports facilities vary by campus. Contact the sports office or student affairs department for details."
+    },
+    {
+        "question": "Are computer labs available?",
+        "answer": "Your department can provide information about computer lab locations, access hours, and usage rules."
+    },
+    {
+        "question": "Is there a transport service for students?",
+        "answer": "Transport routes, fees, and availability depend on the campus. Contact the transport office."
+    },
+    {
+        "question": "Who handles lost and found items?",
+        "answer": "Contact campus security, reception, or student affairs to ask about the lost and found process."
+    },
+    {
+        "question": "Where is the student affairs office?",
+        "answer": "Ask the reception desk or check the campus directory for the student affairs office location."
+    },
+    {
+        "question": "How can I get a student ID card?",
+        "answer": "Follow the student card application instructions from the registrar or student affairs office."
+    },
+    {
+        "question": "What should I do if I lose my student ID card?",
+        "answer": "Report the loss to the relevant university office and ask how to request a replacement card."
+    },
+    {
+        "question": "How can I get an official university email?",
+        "answer": "The IT department or student portal provides instructions for activating your university email account."
+    },
+    {
+        "question": "How do I reset my university email password?",
+        "answer": "Use the official password recovery process or contact the university IT help desk."
+    },
+    {
+        "question": "Where can I report a campus maintenance issue?",
+        "answer": "Report maintenance problems to campus administration or the facilities management office."
+    },
+    {
+        "question": "How can I submit a complaint?",
+        "answer": "Use the official student complaint procedure or contact student affairs for guidance."
+    },
+    {
+        "question": "Is academic counselling available?",
+        "answer": "Ask student affairs or your department whether academic advising or counselling appointments are available."
+    },
+    {
+        "question": "How can I get a recommendation letter?",
+        "answer": "Contact a suitable instructor or department office and follow the university's recommendation letter process."
+    },
+    {
+        "question": "Who can help with general student questions?",
+        "answer": "The student affairs office or campus help desk can direct you to the appropriate university department."
     }
 ]
